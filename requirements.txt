@@ -1,0 +1,12 @@
+openai-whisper
+pyannote.audio
+torch
+torchaudio
+requests
+pydantic-settings
+python-dotenv
+streamlit
+icalendar
+pytest
+pytest-mock
+ruff

@@ -1,0 +1,13 @@
+.env
+data/uploads/
+data/outputs/
+data/meetings.db
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+*.egg-info/
+dist/
+build/

@@ -1,0 +1,11 @@
+Alice: Good morning everyone. Let's get started with the sprint review.
+Bob: Sure. I finished the authentication module last week. All tests are passing.
+Alice: Great. We need to ship v2.0 by end of this sprint. Bob, can you write the release notes?
+Bob: Yes, I'll have them ready by Thursday.
+Carol: I still need to review the design mockups for the dashboard. I can do that by Wednesday.
+Alice: Perfect. Also, someone needs to set up the staging environment before Friday.
+Bob: I can do that too. I'll handle it by Thursday as well.
+Carol: One more thing — we should schedule a demo for the client next week.
+Alice: Good point. Carol, can you send the client a calendar invite for Monday at 10am?
+Carol: Will do.
+Alice: Alright, that covers everything. Thanks everyone.
